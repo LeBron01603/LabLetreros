@@ -1,0 +1,10 @@
+{
+	"dependencies": {
+		"live-server": "^1.2.2"
+	},
+	"type": "module",
+	"devDependencies": {
+		"gh-pages": "^6.3.0",
+		"servor": "^4.0.2"
+	}
+}
